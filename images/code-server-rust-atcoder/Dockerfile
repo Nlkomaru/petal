@@ -31,7 +31,7 @@ RUN --mount=type=cache,target=/root/.cache/nix,sharing=locked \
     nix profile install --profile /nix/var/nix/profiles/default --priority 4 .#rust-atcoder && \
     nix-collect-garbage -d
 
-RUN printf 'coder:x:1000:1000:coder:/home/coder:/nix/var/nix/profiles/default/bin/bash\n' >> /etc/passwd && \
+RUN printf 'coder:x:1000:1000:coder:/home/coder:/nix/var/nix/profiles/default/bin/zsh\n' >> /etc/passwd && \
     printf 'coder:x:1000:\n' >> /etc/group && \
     printf 'coder:!:1::::::\n' >> /etc/shadow && \
     mkdir -p /home/coder/project /home/coder/.cargo /home/coder/.config/code-server/User /home/coder/.local/share/code-server/extensions && \

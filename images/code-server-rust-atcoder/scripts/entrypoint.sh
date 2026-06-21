@@ -3,6 +3,13 @@ set -euo pipefail
 
 mkdir -p "${HOME}/.config/code-server" "${HOME}/.local/share/code-server" "${HOME}/project"
 
+if [[ ! -e "${HOME}/project/compete.toml" ]]; then
+  cp "${HOME}/atcoder-template/compete.toml" "${HOME}/project/compete.toml"
+  cp "${HOME}/atcoder-template/template-cargo-lock.toml" "${HOME}/project/template-cargo-lock.toml"
+  mkdir -p "${HOME}/project/.cargo"
+  cp "${HOME}/atcoder-template/.cargo/config.toml" "${HOME}/project/.cargo/config.toml"
+fi
+
 quote_yaml() {
   local value="${1}"
   printf "'%s'" "${value//\'/\'\'}"

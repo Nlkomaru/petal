@@ -33,24 +33,33 @@
               coreutils
               curl
               fd
+              findutils
+              gawk
               gcc
               git
+              gnugrep
               gnumake
+              gnused
               jq
+              less
               nil
               nixd
               nixfmt
               nodejs_22
+              oh-my-zsh
               openssl
               openssl.dev
               pkg-config
+              procps
               python3
               ripgrep
               rustup
               shadow
+              tree
               unzip
               wget
               zip
+              zsh
             ];
           };
           default = self.packages.${system}.rust-atcoder;

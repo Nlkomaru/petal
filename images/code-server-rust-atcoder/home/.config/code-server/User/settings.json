@@ -3,5 +3,13 @@
   "files.trimTrailingWhitespace": true,
   "rust-analyzer.check.command": "clippy",
   "rust-analyzer.cargo.features": "all",
-  "terminal.integrated.defaultProfile.linux": "bash"
+  "terminal.integrated.defaultProfile.linux": "zsh",
+  "terminal.integrated.profiles.linux": {
+    "zsh": {
+      "path": "/nix/var/nix/profiles/default/bin/zsh"
+    },
+    "bash": {
+      "path": "/nix/var/nix/profiles/default/bin/bash"
+    }
+  }
 }

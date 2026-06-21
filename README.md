@@ -14,7 +14,8 @@ Included runtime:
 - Rust 1.70.0 via rustup, matching AtCoder's current Rust judge
 - rust-analyzer, rustfmt, clippy, rust-src
 - cargo-compete, cargo-edit, cargo-watch, bacon
-- common CLI tools: git, curl, jq, ripgrep, fd, gcc, make, pkg-config, OpenSSL
+- zsh with oh-my-zsh
+- common CLI tools: git, curl, jq, ripgrep, fd, sed, grep, awk, find, less, tree, gcc, make, pkg-config, OpenSSL
 - `/home/coder/atcoder-template` with the AtCoder 202301 Rust crate set and `Cargo.lock`, including `proconio =0.4.5`, `ac-library-rs =0.1.1`, `itertools =0.11.0`, `superslice =1.0.0`, `num =0.4.1`, `rand =0.8.5`, `regex =1.9.1`, `rustc-hash =1.1.0`
 
 Included code-server extensions:
@@ -26,6 +27,31 @@ Included code-server extensions:
 - `eamodio.gitlens`
 - `mkhl.direnv`
 - `jnoortheen.nix-ide`
+
+## AtCoder workflow
+
+Use `/home/coder/project` for contest work. The container seeds this directory with a Rust 1.70.0 / AtCoder 202301 `cargo compete` config when `compete.toml` does not exist.
+
+```bash
+cd /home/coder/project
+cargo compete login atcoder
+cargo compete new abc400
+cd abc400
+```
+
+Edit `src/bin/a.rs`, `src/bin/b.rs`, and so on. Test and submit from the contest package directory:
+
+```bash
+cargo compete test a
+cargo compete submit a
+```
+
+For another contest, go back to `/home/coder/project` and create it:
+
+```bash
+cd /home/coder/project
+cargo compete new arc200
+```
 
 ## Authentication
 
