@@ -23,7 +23,7 @@ permissions:
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_NAME: ${{ github.repository_owner }}/petal
+  IMAGE_NAME: nlkomaru/petal
 
 jobs:
   build:
