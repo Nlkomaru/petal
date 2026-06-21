@@ -1,0 +1,7 @@
+{
+  "editor.formatOnSave": true,
+  "files.trimTrailingWhitespace": true,
+  "rust-analyzer.check.command": "clippy",
+  "rust-analyzer.cargo.features": "all",
+  "terminal.integrated.defaultProfile.linux": "bash"
+}
