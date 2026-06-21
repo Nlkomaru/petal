@@ -40,7 +40,6 @@ RUN printf 'coder:x:1000:1000:coder:/home/coder:/nix/var/nix/profiles/default/bi
 COPY images/code-server-rust-atcoder/scripts/entrypoint.sh /usr/local/bin/entrypoint.sh
 COPY images/code-server-rust-atcoder/scripts/install-rust-tools.sh /usr/local/bin/install-rust-tools.sh
 COPY images/code-server-rust-atcoder/scripts/install-extensions.sh /usr/local/bin/install-extensions.sh
-COPY images/code-server-rust-atcoder/home/ /home/coder/
 
 RUN chmod +x /usr/local/bin/entrypoint.sh /usr/local/bin/install-rust-tools.sh /usr/local/bin/install-extensions.sh && \
     chown -R coder:coder /home/coder
@@ -53,6 +52,8 @@ RUN --mount=type=cache,target=/home/coder/.cargo/registry,uid=1000,gid=1000,shar
     --mount=type=cache,target=/home/coder/.cargo-target,uid=1000,gid=1000,sharing=locked \
     install-rust-tools.sh "$CARGO_COMPETE_VERSION" "$ATCODER_RUST_VERSION" && \
     install-extensions.sh
+
+COPY --chown=coder:coder images/code-server-rust-atcoder/home/ /home/coder/
 
 RUN cargo fetch --locked --manifest-path "$HOME/atcoder-template/Cargo.toml"
 

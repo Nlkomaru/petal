@@ -6,6 +6,7 @@ atcoder_rust_version="${2:?AtCoder rust version is required}"
 
 export CARGO_NET_RETRY=10
 export CARGO_HTTP_MULTIPLEXING=false
+export CARGO_TARGET_DIR=/home/coder/.cargo-target
 
 retry() {
   local attempt=1
