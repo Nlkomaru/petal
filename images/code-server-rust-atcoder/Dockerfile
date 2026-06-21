@@ -8,6 +8,8 @@ ARG ATCODER_RUST_VERSION=1.70.0
 ENV NIX_CONFIG="experimental-features = nix-command flakes" \
     HOME=/home/coder \
     USER=coder \
+    LANG=C.UTF-8 \
+    LC_ALL=C.UTF-8 \
     CARGO_HOME=/home/coder/.cargo \
     RUSTUP_HOME=/home/coder/.rustup \
     PKG_CONFIG_PATH=/nix/var/nix/profiles/default/lib/pkgconfig:/nix/var/nix/profiles/default/share/pkgconfig \
