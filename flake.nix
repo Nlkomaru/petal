@@ -37,11 +37,13 @@
               gawk
               gcc
               git
+              glibc.bin
               gnugrep
               gnumake
               gnused
               jq
               less
+              nano
               nil
               nixd
               nixfmt
@@ -57,6 +59,7 @@
               shadow
               tree
               unzip
+              vim
               wget
               zip
               zsh
