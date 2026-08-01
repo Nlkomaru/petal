@@ -6,7 +6,7 @@ export CARGO_HOME="$HOME/.cargo"
 export RUSTUP_HOME="$HOME/.rustup"
 
 export ZSH="/nix/var/nix/profiles/default/share/oh-my-zsh"
-ZSH_THEME="robbyrussell"
+ZSH_THEME="agnoster"
 plugins=(git rust)
 
 if [ -r "$ZSH/oh-my-zsh.sh" ]; then
