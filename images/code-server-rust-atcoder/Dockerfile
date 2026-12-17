@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.7
 
-FROM nixos/nix:2.28.3
+FROM nixos/nix:2.36.1
 
 ARG CARGO_COMPETE_VERSION=0.10.7
 ARG ATCODER_RUST_VERSION=1.70.0
